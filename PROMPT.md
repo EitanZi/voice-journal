@@ -40,7 +40,9 @@ Build this:
    for each trait; a brief of up to 25 lines at the end. Show it to me and let me correct it. The skill tells you to
    reread the brief before every entry and to refresh the portrait every month or two.
 
-4. Walk me through building the iPhone Shortcut, one action at a time, and wait for my "done" after each:
+4. Build the iPhone Shortcut. If you have computer use and my Mac has iPhone Mirroring (macOS 15 / iOS 18 or later),
+   build it yourself in the iPhone Mirroring window and show me each step; let me answer the iOS access prompts.
+   Otherwise walk me through it, one action at a time, and wait for my "done" after each:
    Get Contents of Folder (inbox) -> Repeat with Each -> Get Details of Files (Name) ->
    Get Dates from Input (from the name) -> Replace Text with the regular expression ^\d{4}-\d{2}-\d{2}\s*
    (gives the title) -> get the text of the file -> the Journal app's create-entry action with text,

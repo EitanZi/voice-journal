@@ -79,6 +79,8 @@ Settings:
 
 ### 2. iPhone: the Shortcut
 
+**Recommended: let the agent build it.** macOS has iPhone Mirroring: your iPhone screen in a Mac window. An agent with computer use opens that window and builds the shortcut and the automation from the table below by itself. That is how ours was built. You need macOS 15 and iOS 18 or later, both on one Apple Account, the iPhone locked and nearby (iPhone Mirroring may be unavailable in some regions, such as the EU), and an agent with computer use, for example Claude in the desktop app. Answer the iOS access prompts ("Always Allow") yourself, or explicitly let the agent press them. Without iPhone Mirroring, build it by hand from the same table.
+
 Open **Shortcuts**, create a new shortcut, name it for example `Diary to Journal`, and add these actions in order. Action names are from the English Shortcuts app; items marked **(?)** are written from memory and may be named a little differently on your iOS version. Search the action list by keyword if a name does not match.
 
 | # | Action | Settings |
@@ -126,9 +128,9 @@ Be honest with yourself about where the text goes:
 - If you dictate through a messenger bot, the audio and text also pass through that messenger.
 - Keep the day files and the state file out of public repositories. Add them to `.gitignore`.
 
-## Untested alternative: computer use + iPhone Mirroring
+## Untested: typing entries through iPhone Mirroring
 
-An agent with computer use could open macOS iPhone Mirroring and type the entry straight into the Journal app on the mirrored phone. No files, no Shortcut. We have not tried it. It would be slower, it depends on pixel-level UI steps that break with any iOS update, and iPhone Mirroring works only while the phone is locked and nearby. The file + Shortcut path is boring and reliable, so we stayed with it.
+The same agent could skip the files entirely and type each entry into Journal through iPhone Mirroring every evening. We have not tried it. It is slower, breaks with any iOS interface change and needs the phone nearby every day. Using iPhone Mirroring once to build the shortcut is handy; using it daily is not.
 
 ## Not verified
 
