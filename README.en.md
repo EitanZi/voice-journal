@@ -4,7 +4,7 @@ Tell your AI assistant about your day, and a clean entry in your own words appea
 
 You do not set anything up by hand: the assistant builds it all from one prompt.
 
-Русская версия: [README.md](README.md).
+Русская версия: [README.ru.md](README.ru.md).
 
 ![How an entry gets into Journal](images/how-it-works.en.png)
 

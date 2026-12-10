@@ -41,7 +41,7 @@ Why polished and not raw: the first version of this setup sent raw transcripts. 
 | `journal_export.py` | Small Python script (standard library only). Validates day files and writes the text files. |
 | `SKILL.md` | Instructions for the agent: entry format, editing rules, how to run the script. |
 | `images/how-it-works.en.png` | The diagram. A Russian version is `images/how-it-works.png`. |
-| `README.en.md` | The short guide and the prompt for your agent. |
+| `README.en.md`, `README.ru.md` | The short guide and the prompt for your agent. |
 | `style/PORTRAIT.example.md` | The shape of a style portrait. Your real one stays private. |
 
 ## Requirements
