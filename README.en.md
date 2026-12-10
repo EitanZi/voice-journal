@@ -13,7 +13,7 @@ Apple Journal has no API. On the Mac it has no AppleScript support and no Shortc
 
 The agent writes in your voice from a style portrait built from your own words (see `SKILL.md`, «Style portrait»), not from its own earlier entries.
 
-![How an entry gets to Journal](images/how-it-works.png)
+![How an entry gets to Journal](images/how-it-works.en.png)
 
 Русская версия: [README.md](README.md).
 
@@ -38,6 +38,7 @@ Why polished and not raw: the first version of this setup sent raw transcripts. 
 |---|---|
 | `journal_export.py` | Small Python script (standard library only). Validates day files and writes the text files. |
 | `SKILL.md` | Instructions for the agent: entry format, editing rules, how to run the script. |
+| `images/how-it-works.en.png` | The diagram. A Russian version is `images/how-it-works.png`. |
 | `PROMPT.md` | One prompt to paste into your agent so it builds the whole setup for you. |
 | `style/PORTRAIT.example.md` | The shape of a style portrait. Your real one stays private. |
 
@@ -46,6 +47,7 @@ Why polished and not raw: the first version of this setup sent raw transcripts. 
 - A Mac and an iPhone on the same Apple Account, with iCloud Drive turned on.
 - Apple Journal on the iPhone (iOS 17.2 or later; the Journal actions in Shortcuts may need a newer iOS, see "Not verified" below).
 - Any AI coding agent that can read instructions and run a script: Claude Code, Codex or similar.
+- The agent does not have to live on your Mac. A cloud assistant (for example Dots) can work too, if it can save a text file into a cloud folder your iPhone sees (iCloud Drive, Dropbox, Google Drive) in the same format the script writes. We have not tested this.
 - Python 3.9+ (already on a Mac with the Xcode command line tools).
 - Optional: local speech-to-text on the Mac (any Whisper-based tool) if you dictate through a channel that gives the agent audio files.
 
