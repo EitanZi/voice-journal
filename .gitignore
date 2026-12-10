@@ -1,0 +1,5 @@
+journal/
+journal-exported.txt
+style/PORTRAIT.md
+.DS_Store
+__pycache__/
